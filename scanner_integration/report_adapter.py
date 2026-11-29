@@ -349,9 +349,6 @@ def sanitize_dict(obj: Any) -> Any:
 
     return obj
 
-    return obj
-
-
 def sanitize_local_paths(obj: Any, parent_key: str = "") -> Any:
     if isinstance(obj, dict):
         return {
